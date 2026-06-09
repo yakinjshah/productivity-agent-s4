@@ -1,0 +1,8 @@
+Explore the codebase to answer: {question}
+
+Steps:
+1. Grep for keywords related to the question (auth, guard, middleware, module).
+2. Glob for likely file patterns (**/*auth*, **/*guard*, **/*.module.ts).
+3. Read only the top 5 matched files.
+4. Summarize the flow in 3-6 bullet points with file paths.
+5. Append findings to scratchpad.md under heading: ## {question}
